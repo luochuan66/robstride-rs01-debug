@@ -1,0 +1,10 @@
+name: duoji
+channels:
+  - defaults
+dependencies:
+  - python=3.10
+  - pyserial=3.5
+  - pip
+variables:
+  PYTHONNOUSERSITE: "1"
+  PYTHONPATH: ""
