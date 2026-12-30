@@ -3,6 +3,11 @@
 本脚本全程不访问串口，只验证协议封装逻辑是否正确。
 """
 
+import sys as _sys
+from pathlib import Path as _Path
+_APP_DIR = _Path(__file__).resolve().parent.parent / 'app'
+if str(_APP_DIR) not in _sys.path:
+    _sys.path.insert(0, str(_APP_DIR))
 from robstride_protocol import (
     DEFAULT_HOST_ID,
     DEFAULT_MOTOR_ID,
